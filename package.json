@@ -1,0 +1,23 @@
+{
+  "name": "ri1",
+  "version": "1.0.0",
+  "description": "atividade de revisão individual",
+  "keywords": [
+    "vingadores"
+  ],
+  "homepage": "https://github.com/lucasfisioramos-cmyk/RI1#readme",
+  "bugs": {
+    "url": "https://github.com/lucasfisioramos-cmyk/RI1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasfisioramos-cmyk/RI1.git"
+  },
+  "license": "ISC",
+  "author": "Lucas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
